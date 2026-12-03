@@ -1,7 +1,7 @@
 {
-  "version": "1.4.92",
-  "notes": "ملاحظات صوتية في المشروع\nتنزيل صور المشروع\nإضافة وحذف الروابط\nتصميم جديد للضغط\nبطاقات لينكدإن متساوية\nمؤقّت المهمة أصغر\nصور المشاريع تملأ البطاقة",
-  "notes_en": "Voice notes in projects\nDownload project media\nAdd and delete links\nNew compress design\nEqual LinkedIn cards\nSmaller task timer\nProject images fill cards",
+  "version": "1.4.93",
+  "notes": "تصميم جديد للوحة التحكم\nتصميم جديد للمصاريف\nتصميم جديد للمفضلة\nنوافذ إضافة أجمل\nترتيب الأهداف بالسحب\nنافذة حذف جديدة",
+  "notes_en": "New dashboard design\nNew expenses design\nNew favorites design\nNicer add dialogs\nDrag to reorder goals\nNew delete dialog",
   "android_url": "https://play.google.com/store/apps/details?id=com.alqaddi.anchor",
   "windows_url": "https://github.com/AlqaddiX/anchor-privacy/releases/latest",
   "linux_url": "https://github.com/AlqaddiX/anchor-privacy/releases/latest"
