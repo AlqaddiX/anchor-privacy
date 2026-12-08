@@ -1,7 +1,7 @@
 {
-  "version": "1.4.93",
-  "notes": "تصميم جديد للوحة التحكم\nتصميم جديد للمصاريف\nتصميم جديد للمفضلة\nنوافذ إضافة أجمل\nترتيب الأهداف بالسحب\nنافذة حذف جديدة",
-  "notes_en": "New dashboard design\nNew expenses design\nNew favorites design\nNicer add dialogs\nDrag to reorder goals\nNew delete dialog",
+  "version": "1.4.94",
+  "notes": "وضع ليلي لقراءة الكتب\nعلامة على سطر في الكتاب\nقراءة بملء الشاشة\nإصلاح تثبيت تقريب الكتاب\nشارة PDF وزرّ ابدأ القراءة\nمشاريع أوضح على الهاتف\nالضغط لا يكبّر الملف\nإصلاح اختيار الفيديو\nنافذة أحداث التقويم",
+  "notes_en": "Night mode for reading\nMark a line in a book\nFull-screen reading\nZoom lock is remembered\nPDF badge and Start reading\nClearer projects on phone\nCompression never grows files\nVideo picking fixed\nCalendar events window",
   "android_url": "https://play.google.com/store/apps/details?id=com.alqaddi.anchor",
   "windows_url": "https://github.com/AlqaddiX/anchor-privacy/releases/latest",
   "linux_url": "https://github.com/AlqaddiX/anchor-privacy/releases/latest"
