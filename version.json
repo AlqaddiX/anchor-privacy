@@ -1,7 +1,7 @@
 {
-  "version": "1.4.94",
-  "notes": "وضع ليلي لقراءة الكتب\nعلامة على سطر في الكتاب\nقراءة بملء الشاشة\nإصلاح تثبيت تقريب الكتاب\nشارة PDF وزرّ ابدأ القراءة\nمشاريع أوضح على الهاتف\nالضغط لا يكبّر الملف\nإصلاح اختيار الفيديو\nنافذة أحداث التقويم",
-  "notes_en": "Night mode for reading\nMark a line in a book\nFull-screen reading\nZoom lock is remembered\nPDF badge and Start reading\nClearer projects on phone\nCompression never grows files\nVideo picking fixed\nCalendar events window",
+  "version": "1.4.95",
+  "notes": "تصميم جديد لصفحة القرآن\nتصميم جديد للأذكار والورد\nتصميم جديد للأحاديث\nترتيب الورد والأذكار بالسحب\nبطاقة تقويم جديدة\nنافذة فكرة سريعة جديدة\nإصلاح اتجاه الأسطر العربية\nرسائل مزامنة أوضح",
+  "notes_en": "New Quran page design\nNew adhkar and wird design\nNew hadith design\nDrag to reorder wird and adhkar\nNew calendar card\nNew quick idea window\nArabic line direction fixed\nClearer sync messages",
   "android_url": "https://play.google.com/store/apps/details?id=com.alqaddi.anchor",
   "windows_url": "https://github.com/AlqaddiX/anchor-privacy/releases/latest",
   "linux_url": "https://github.com/AlqaddiX/anchor-privacy/releases/latest"
