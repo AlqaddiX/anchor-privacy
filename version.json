@@ -1,7 +1,7 @@
 {
-  "version": "1.4.96",
-  "notes": "أشكال جاهزة في المعلومة\nجداول وبطاقات بيانات\nصناديق ملوّنة وقوالب\nاشتراك 6 شهور\nالكيبورد يُغلق بعد الحفظ",
-  "notes_en": "Ready layouts in entries\nTables and data cards\nColored boxes and templates\n6-month subscription\nKeyboard closes after saving",
+  "version": "1.4.97",
+  "notes": "ختمة التلاوة في الصلاة\nزرّ «حدث» يضيف إلى التقويم\nإضافة رابط لينكدإن من الرئيسية\nالمؤقّت لا يتوقّف عند مغادرة التطبيق\nعناوين الإعدادات في سطر واحد",
+  "notes_en": "Khatma for recitation in prayer\n«Event» button adds to calendar\nAdd a LinkedIn link from home\nTimer keeps running in background\nSettings titles on one line",
   "android_url": "https://play.google.com/store/apps/details?id=com.alqaddi.anchor",
   "windows_url": "https://github.com/AlqaddiX/anchor-privacy/releases/latest",
   "linux_url": "https://github.com/AlqaddiX/anchor-privacy/releases/latest"
